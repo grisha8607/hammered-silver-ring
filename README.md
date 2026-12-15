@@ -16,7 +16,7 @@ The cross sits below the surface beside the overlap. The initials А. А. Г. Г
 
 <img src="Ag925_21_CAST.png" alt="Final ring with a tapered sprue marked 21" width="360">
 
-I used AI-assisted Python scripting in Blender to orient the ring upright, build a tapered sprue from a series of cross-sections and join it to the underside of the band. The raised size mark comes off with the sprue.
+A Python script in Blender oriented the ring upright, built a tapered sprue from a series of cross-sections, and joined it to the underside of the band. The raised size mark comes off with the sprue.
 
 | Measurement | Final model with sprue |
 | --- | ---: |
