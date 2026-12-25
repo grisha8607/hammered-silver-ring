@@ -30,3 +30,8 @@ A Python script in Blender oriented the ring upright, built a tapered sprue from
 Run **python audit.py Ag925_21_CAST.stl** with Python 3.11. The script checks that each directed edge has one opposite edge, sums signed tetrahedral volumes and estimates mass using 10.36 g/cm³. The mesh passed the edge check. This check alone cannot detect self-intersections or assess casting quality.
 
 These images are Blender renders. The model has no shrinkage compensation. Confirm scale, sprue placement and finishing allowances with the casting workshop before printing. Final weight and surface relief will depend on the alloy and finishing process.
+
+---
+
+**Grigor Apinyan** · Available for remote work and freelance projects  
+[apinyangrigor@gmail.com](mailto:apinyangrigor@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
